@@ -1,0 +1,8 @@
+1. Mis on PowerShell ja cmdlet?
+PowerShell on interaktiivne käsureatööriist korduvate haldustoimingute automatiseerimiseks. Selles saab käivitada skripte (faililaiendiga .ps1), mis sisaldavad käske kindla ülesande täitmiseks. Skriptide kirjutamiseks sobib näiteks PowerShell ISE.
+
+Cmdlet on PowerShelli käsk, millega tehakse mingi toiming. Kaks peamist abikäsku teiste käskude leidmiseks ja uurimiseks:
+
+Get-Command – otsib saadaolevaid käske (nt Get-Command *Service* leiab kõik teenustega seotud käsud).
+
+Get-Help – kuvab käsu kirjelduse ja parameetrid (nt Get-Help Restart-Service -Online avab dokumentatsiooni veebibrauseris).
